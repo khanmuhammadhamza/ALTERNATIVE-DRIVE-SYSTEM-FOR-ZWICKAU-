@@ -1,7 +1,7 @@
 # Feasibility & Life-Cycle Cost Assessment of Alternative Drive Systems (BEMU vs. HEMU) for Regional Rail Transit (RB95)
 
 > **Academic Project** | Westsächsische Hochschule Zwickau (WHZ) – Faculty of Automotive Engineering  
-> **Authors**: Abdur Rafay, Muhammad Hamza Khan, Krushang Desai  
+> **Authors**: Muhammad Hamza Khan, Abdur Rafay, Krushang Desai  
 > **Route**: RB95 (Zwickau Hbf – Aue – Johanngeorgenstadt) | Erzgebirgsbahn (55.4 km)
 
 ---
@@ -55,13 +55,3 @@ Given the mountainous topography, steep gradients (up to ~28‰), and lack of ov
 2. **Energy Consumption Modeling**: Segment-wise calculations tracking acceleration, gradient resistances, regenerative braking efficiency, and auxiliary electrical loads.
 3. **Charging Infrastructure Design**: Feasibility of overhead island charging vs. stationary fast-charging terminals ($600\text{ kW}$) integrated into regular dwell times.
 4. **Life-Cycle Cost (LCC) Estimation**: Comprehensive modeling covering fleet acquisition, energy/hydrogen tariffs, infrastructure maintenance, train crew labor, and battery/fuel cell degradation overheads.
-
----
-
-## 📁 Repository Structure
-
-```text
-├── docs/
-│   ├── Comparison_of_BEMU_and_HEMU_Report.pdf  # Final Comprehensive Technical & Cost Report
-│   └── Presentation_Slides.pdf                 # Project Defense & Summary Slides
-└── README.md                                   # Project Overview & Summary
